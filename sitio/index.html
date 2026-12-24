@@ -11,7 +11,7 @@
 {
   let tema = null;
   try { tema = localStorage.getItem("tema"); } catch {}
-  if (tema !== "dark" && tema !== "light") tema = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+  if (!["sol","noche","oceano","abismo","bosque","chicle","uva","coral","navidad"].includes(tema)) tema = tema === "dark" || (tema !== "light" && matchMedia("(prefers-color-scheme: dark)").matches) ? "noche" : "sol";
   document.documentElement.dataset.theme = tema;
 }
 </script>
@@ -39,10 +39,22 @@
       <button type="button" data-tipo="web" aria-pressed="false">Web</button>
       <button type="button" data-tipo="pc" aria-pressed="false">Consola</button>
     </div>
-    <button type="button" id="tema" aria-label="Cambiar a modo oscuro">
-      <svg class="luna" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500z"/></svg>
-      <svg class="sol" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.500"/><path d="M12 2v2.500M12 19.500V22M2 12h2.500M19.500 12H22M4.900 4.900l1.800 1.800M17.300 17.300l1.800 1.800M4.900 19.100l1.800-1.800M17.300 6.700l1.800-1.800"/></svg>
-    </button>
+    <div class="temas">
+      <button type="button" id="tema" aria-label="Elegir tema" title="Elegir tema" aria-expanded="false" aria-controls="panel">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0 0 18c1.500 0 2.200-1 1.800-2.200-.5-1.600.4-2.800 2-2.800H18c1.800 0 3-1.300 3-3.500C21 7 17 3 12 3z"/><path d="M7.500 12.500h.01M9.500 8h.01M14.500 7.500h.01M17.500 11h.01" stroke-width="3"/></svg>
+      </button>
+      <div id="panel" role="group" aria-label="Temas" hidden>
+        <button type="button" data-theme="sol">Sol</button>
+        <button type="button" data-theme="noche">Noche</button>
+        <button type="button" data-theme="oceano">Océano</button>
+        <button type="button" data-theme="abismo">Abismo</button>
+        <button type="button" data-theme="bosque">Bosque</button>
+        <button type="button" data-theme="chicle">Chicle</button>
+        <button type="button" data-theme="uva">Uva</button>
+        <button type="button" data-theme="coral">Coral</button>
+        <button type="button" data-theme="navidad">Navidad</button>
+      </div>
+    </div>
   </div>
   <p id="aviso" role="status">Cargando la lista…</p>
   <ul class="lista" id="lista"></ul>

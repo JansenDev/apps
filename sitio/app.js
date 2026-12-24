@@ -101,18 +101,26 @@ $("filtros").onclick = (e) => {
   for (const x of $("filtros").children) x.setAttribute("aria-pressed", x === b);
   dibujar();
 };
-const raiz = document.documentElement;
-const rotularTema = () => {
-  const texto = raiz.dataset.theme === "dark" ? "Cambiar a modo claro" : "Cambiar a modo oscuro";
-  $("tema").setAttribute("aria-label", texto);
-  $("tema").title = texto;
+const raiz = document.documentElement, panel = $("panel");
+function abrirTemas(abierto) {
+  panel.hidden = !abierto;
+  $("tema").setAttribute("aria-expanded", abierto);
+}
+function marcarTema() {
+  for (const b of panel.children) b.setAttribute("aria-pressed", b.dataset.theme === raiz.dataset.theme);
+  document.querySelector("meta[name=theme-color]").content = getComputedStyle(raiz).getPropertyValue("--sol").trim();
+}
+$("tema").onclick = () => abrirTemas(panel.hidden);
+panel.onclick = (e) => {
+  const b = e.target.closest("button");
+  if (!b) return;
+  raiz.dataset.theme = b.dataset.theme;
+  try { localStorage.setItem("tema", b.dataset.theme); } catch {}
+  marcarTema();
 };
-$("tema").onclick = () => {
-  raiz.dataset.theme = raiz.dataset.theme === "dark" ? "light" : "dark";
-  try { localStorage.setItem("tema", raiz.dataset.theme); } catch {}
-  rotularTema();
-};
-rotularTema();
+document.addEventListener("click", (e) => { if (!e.target.closest(".temas")) abrirTemas(false); });
+document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !panel.hidden) { abrirTemas(false); $("tema").focus(); } });
+marcarTema();
 
 fetch("datos.json", { cache: "no-cache" }).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then((d) => {
   programas = d;
