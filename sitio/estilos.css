@@ -1,0 +1,45 @@
+:root{color-scheme:light dark;--bg:#fff;--ink:#1c1a17;--suave:#65605a;--linea:#e2ded7;--campo:#f5f2ec;--sol:#ffc22e}
+@media(prefers-color-scheme:dark){:root{--bg:#1a1815;--ink:#f6f2ea;--suave:#b5aea3;--linea:#3a362f;--campo:#28251f}}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Rethink Sans",system-ui,sans-serif}
+.ancho{max-width:1200px;margin-inline:auto;padding-inline:max(16px,4vw)}
+h1,h2,h3,p{margin:0}
+a{color:inherit;text-underline-offset:3px}
+header{background:var(--sol);color:#1c1a17;overflow:hidden}
+header .ancho{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center;min-height:300px}
+h1{font-size:clamp(34px,5vw,56px);line-height:1.03;font-weight:800;letter-spacing:-.02em;text-wrap:balance}
+header p{margin-top:14px;font-size:18px;max-width:34ch}
+.mosaico{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;transform:rotate(-8deg) scale(1.08)}
+.mosaico img{width:100%;aspect-ratio:1;display:block;border-radius:22%;box-shadow:0 6px 0 #c98a00}
+.controles{display:flex;flex-wrap:wrap;gap:12px;padding-block:28px 12px}
+input{flex:1 1 240px;min-height:46px;padding:0 16px;font:inherit;color:inherit;background:var(--campo);border:1px solid var(--linea);border-radius:12px}
+.filtros{display:flex;flex-wrap:wrap;gap:8px}
+button,.boton{font:inherit;font-weight:600;min-height:46px;padding:0 16px;border-radius:12px;border:1px solid var(--linea);background:none;color:inherit;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.boton{background:var(--sol);border-color:var(--sol);color:#1c1a17}
+.boton.segundo{background:none;border-color:var(--ink);color:inherit}
+:focus-visible{outline:3px solid #2673d9;outline-offset:2px}
+#aviso{color:var(--suave);padding-block:8px}
+.lista{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));column-gap:40px}
+.lista>li{border-top:1px solid var(--linea);padding-block:24px;display:flex;flex-direction:column;gap:14px}
+.cabeza{display:flex;gap:16px;align-items:center}
+.cabeza img{width:64px;height:64px;border-radius:15px;flex:none}
+h3{font-size:22px;line-height:1.15;font-weight:800}
+.dato{color:var(--suave);font-size:15px}
+.dato b{color:var(--ink)}
+.acciones{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
+.comando{display:flex;gap:8px;align-items:center;background:var(--campo);border-radius:12px;padding:4px 4px 4px 12px}
+.comando code{overflow-x:auto;white-space:nowrap;font-size:13px;flex:1;padding-block:8px}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+details h4{margin:10px 0 2px;font-size:15px}
+details ul{margin:0;padding-left:20px;font-size:15px}
+.ayuda{border-top:1px solid var(--linea);padding-block:32px}
+.ayuda p{max-width:68ch;margin-top:8px}
+h2{font-size:24px;line-height:1.2}
+footer{padding-block:0 40px}
+dialog{border:0;border-radius:20px;padding:24px;background:var(--bg);color:var(--ink);text-align:center;max-width:320px}
+dialog::backdrop{background:#000a}
+dialog img{display:block;margin:16px auto;background:#fff;border-radius:12px}
+dialog button{margin-top:16px;width:100%}
+@media(max-width:700px){header .ancho{grid-template-columns:minmax(0,1fr);gap:28px;padding-top:36px}.mosaico{grid-template-columns:repeat(6,1fr);gap:10px;transform:none;padding-bottom:28px}.mosaico img:nth-child(n+7){display:none}.filtros button{padding-inline:13px}}

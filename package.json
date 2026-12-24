@@ -1,0 +1,1 @@
+{"name":"apps","private":true,"type":"module","scripts":{"generar":"node generar.mjs"},"dependencies":{"qrcode":"1.5.4"}}

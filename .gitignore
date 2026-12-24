@@ -1,0 +1,4 @@
+node_modules/
+sitio/datos.json
+sitio/qr/
+.DS_Store
