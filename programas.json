@@ -9,5 +9,12 @@
   {"id":"navidad","nombre":"Tarjeta de Navidad","tipos":["web"],"descripcion":"Crea una tarjeta con nieve, villancicos y tu mensaje, y envía el enlace.","web":"https://jansendev.github.io/navidad/crear.html"},
   {"id":"lyric","nombre":"Lyric","tipos":["web","pc"],"descripcion":"Dedica una canción con su letra sincronizada, o sigue la letra en tu consola.","web":"https://jansendev.github.io/lyric/crear.html","comando":"curl -fsSL https://raw.githubusercontent.com/JansenDev/lyric/main/install.sh | sh","sistema":"Linux, macOS y WSL","pagina":"https://github.com/JansenDev/lyric"},
   {"id":"ramita","nombre":"Ramita","tipos":["web"],"descripcion":"Árboles que guardan mensajes hasta una fecha. Se entra con Google.","web":"https://ramita.web.app/"},
-  {"id":"pdfterm","nombre":"pdfterm","tipos":["pc"],"descripcion":"Lee libros en PDF desde la terminal, sin visor gráfico.","repo":"JansenDev/pdfterm","comando":"curl -fsSL https://raw.githubusercontent.com/JansenDev/pdfterm/main/install.sh | bash","sistema":"Linux","pagina":"https://github.com/JansenDev/pdfterm"}
+  {"id":"pdfterm","nombre":"pdfterm","tipos":["pc"],"descripcion":"Lee libros en PDF desde la terminal, sin visor gráfico.","repo":"JansenDev/pdfterm","comando":"curl -fsSL https://raw.githubusercontent.com/JansenDev/pdfterm/main/install.sh | bash","sistema":"Linux","pagina":"https://github.com/JansenDev/pdfterm"},
+  {
+    "id": "tomo-plugins",
+    "nombre": "Taller de plugins",
+    "tipos": ["web"],
+    "descripcion": "Arma plugins de lectura señalando los elementos de una web, con vista previa.",
+    "web": "https://jansendev.github.io/tomo-plugins/"
+  }
 ]
