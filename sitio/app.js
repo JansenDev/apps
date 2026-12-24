@@ -1,7 +1,7 @@
 // Dibuja la lista con datos.json (creado al publicar) y luego pregunta a GitHub por versiones
 // más nuevas. Si GitHub no responde, se queda con lo que trae datos.json.
 const $ = (id) => document.getElementById(id);
-const TIPOS = { android: "Android", web: "Web", pc: "Consola" };
+const TIPOS = { android: "Android", web: "Web", escritorio: "Mac y Windows", pc: "Consola" };
 let programas = [], tipo = "";
 
 function el(etiqueta, props = {}, ...hijos) {
@@ -13,7 +13,7 @@ const fecha = (iso) => new Date(iso).toLocaleDateString("es", { day: "numeric", 
 const tamano = (b) => b >= 1048576 ? `${(b / 1048576).toLocaleString("es", { maximumFractionDigits: 1 })} MB` : `${Math.max(1, Math.round(b / 1024))} KB`;
 const version = (r) => r.tag_name.replace(/^v/i, "");
 const plano = (t) => t.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "");
-const instalable = (p) => p.releases?.[0]?.assets.find((a) => p.archivo ? a.name === p.archivo : /\.(apk|deb)$/.test(a.name));
+const instalable = (p) => !p.archivos && p.releases?.[0]?.assets.find((a) => p.archivo ? a.name === p.archivo : /\.(apk|deb)$/.test(a.name));
 
 function novedades(p) {
   if (!p.releases?.length) return null;
@@ -35,6 +35,11 @@ function tarjeta(p) {
 
   const acciones = el("div", { className: "acciones" });
   if (archivo) acciones.append(el("a", { className: "boton", href: archivo.browser_download_url, textContent: p.archivo ? "Descargar" : "Descargar .deb" }));
+  // Programas con un instalador por sistema.
+  for (const [sistema, nombre] of Object.entries(p.archivos ?? {})) {
+    const a = r?.assets.find((x) => x.name === nombre);
+    if (a) acciones.append(el("a", { className: "boton", href: a.browser_download_url, textContent: sistema, ariaLabel: `Descargar ${p.nombre} para ${sistema}`, title: tamano(a.size) }));
+  }
   if (p.web) acciones.append(el("a", { className: archivo ? "boton segundo" : "boton", href: p.web, textContent: "Abrir web" }));
   if (p.pagina) acciones.append(el("a", { className: "boton segundo", href: p.pagina, textContent: "Ver más" }));
   if (p.enlace) acciones.append(el("button", { type: "button", textContent: "QR", ariaLabel: `Código QR de ${p.nombre}`, onclick: () => {
@@ -57,7 +62,7 @@ function tarjeta(p) {
   }
   return el("li", {},
     el("div", { className: "cabeza" }, el("img", { src: `iconos/${p.id}.svg`, alt: "" }),
-      el("div", {}, el("h3", { textContent: p.nombre }), el("p", { className: "dato", textContent: p.tipos.map((t) => TIPOS[t]).join(" y ") }))),
+      el("div", {}, el("h3", { textContent: p.nombre }), el("p", { className: "dato", textContent: p.tipos.map((t) => TIPOS[t]).join(p.archivos ? ", " : " y ") }))),
     el("p", { textContent: p.descripcion }), dato, comando, novedades(p), acciones);
 }
 

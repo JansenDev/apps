@@ -24,7 +24,7 @@ await Promise.all(programas.map(async (p) => {
     const fecha = r.headers.get("last-modified");
     if (fecha) p.webFecha = new Date(fecha).toISOString();
   }
-  const enlace = p.archivo ? `https://github.com/${p.repo}/releases/latest/download/${p.archivo}` : p.web;
+  const enlace = p.archivo ? `https://github.com/${p.repo}/releases/latest/download/${p.archivo}` : p.web ?? (p.archivos && p.pagina);
   if (enlace) {
     p.enlace = enlace;
     await writeFile(`sitio/qr/${p.id}.svg`, await QRCode.toString(enlace, { type: "svg", margin: 2 }));

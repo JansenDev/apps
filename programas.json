@@ -5,6 +5,15 @@
   {"id":"meme-sound","nombre":"Meme Sound","tipos":["android"],"descripcion":"Tu botonera de sonidos: recorta un audio o video y tócalo al instante.","repo":"JansenDev/meme-sound-web","archivo":"MemeSound.apk","pagina":"https://jansendev.github.io/meme-sound-web/"},
   {"id":"mi-recetario","nombre":"Mi Recetario","tipos":["android"],"descripcion":"Tus libros de cocina en papel, convertidos en libros virtuales sin internet.","repo":"JansenDev/mi-recetario-web","archivo":"MiRecetario.apk"},
   {"id":"cartas-de-mesa","nombre":"Cartas de Mesa","tipos":["android"],"descripcion":"Fotografía las cartas de tus juegos y juega en grupo sin internet.","repo":"JansenDev/cartas-de-mesa-web","archivo":"CartasDeMesa.apk","pagina":"https://jansendev.github.io/cartas-de-mesa-web/"},
+  {
+    "id": "pegatodo",
+    "nombre": "Pegatodo",
+    "tipos": ["android", "escritorio"],
+    "descripcion": "Copia en un equipo y pega en otro, por Wi-Fi o cable USB.",
+    "repo": "JansenDev/pegatodo-web",
+    "archivos": { "Android": "Pegatodo.apk", "Mac": "Pegatodo-Mac.dmg", "Windows": "Pegatodo-Windows.exe" },
+    "pagina": "https://jansendev.github.io/pegatodo-web/"
+  },
   {"id":"sorteos","nombre":"Sorteos","tipos":["android","web"],"descripcion":"Ruleta, dados, moneda, tómbola, equipos y retos, con azar justo.","repo":"JansenDev/sorteos","archivo":"Sorteos.apk","web":"https://jansendev.github.io/sorteos/"},
   {"id":"navidad","nombre":"Tarjeta de Navidad","tipos":["web"],"descripcion":"Crea una tarjeta con nieve, villancicos y tu mensaje, y envía el enlace.","web":"https://jansendev.github.io/navidad/crear.html"},
   {"id":"lyric","nombre":"Lyric","tipos":["web","pc"],"descripcion":"Dedica una canción con su letra sincronizada, o sigue la letra en tu consola.","web":"https://jansendev.github.io/lyric/crear.html","comando":"curl -fsSL https://raw.githubusercontent.com/JansenDev/lyric/main/install.sh | sh","sistema":"Linux, macOS y WSL","pagina":"https://github.com/JansenDev/lyric"},
