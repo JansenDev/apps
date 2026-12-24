@@ -101,6 +101,19 @@ $("filtros").onclick = (e) => {
   for (const x of $("filtros").children) x.setAttribute("aria-pressed", x === b);
   dibujar();
 };
+const raiz = document.documentElement;
+const rotularTema = () => {
+  const texto = raiz.dataset.theme === "dark" ? "Cambiar a modo claro" : "Cambiar a modo oscuro";
+  $("tema").setAttribute("aria-label", texto);
+  $("tema").title = texto;
+};
+$("tema").onclick = () => {
+  raiz.dataset.theme = raiz.dataset.theme === "dark" ? "light" : "dark";
+  try { localStorage.setItem("tema", raiz.dataset.theme); } catch {}
+  rotularTema();
+};
+rotularTema();
+
 fetch("datos.json", { cache: "no-cache" }).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then((d) => {
   programas = d;
   $("resumen").textContent = `${d.length} programas gratis: apps para Android, webs y herramientas de consola.`;

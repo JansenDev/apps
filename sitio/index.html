@@ -6,6 +6,15 @@
 <title>Programas de JansenDev</title>
 <meta name="description" content="Apps para Android, webs y programas de consola, gratis: versión, novedades y descarga de cada uno.">
 <meta name="theme-color" content="#ffc22e">
+<script>
+// Antes de dibujar, para que no parpadee: el tema elegido o, la primera vez, el del sistema.
+{
+  let tema = null;
+  try { tema = localStorage.getItem("tema"); } catch {}
+  if (tema !== "dark" && tema !== "light") tema = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+  document.documentElement.dataset.theme = tema;
+}
+</script>
 <link rel="icon" href="icono.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rethink+Sans:wght@400;600;800&display=swap">
@@ -30,6 +39,10 @@
       <button type="button" data-tipo="web" aria-pressed="false">Web</button>
       <button type="button" data-tipo="pc" aria-pressed="false">Consola</button>
     </div>
+    <button type="button" id="tema" aria-label="Cambiar a modo oscuro">
+      <svg class="luna" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500z"/></svg>
+      <svg class="sol" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.500"/><path d="M12 2v2.500M12 19.500V22M2 12h2.500M19.500 12H22M4.900 4.900l1.800 1.800M17.300 17.300l1.800 1.800M4.900 19.100l1.800-1.800M17.300 6.700l1.800-1.800"/></svg>
+    </button>
   </div>
   <p id="aviso" role="status">Cargando la lista…</p>
   <ul class="lista" id="lista"></ul>
