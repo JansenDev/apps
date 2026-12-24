@@ -107,9 +107,21 @@ function abrirTemas(abierto) {
   $("tema").setAttribute("aria-expanded", abierto);
 }
 function marcarTema() {
-  for (const b of panel.children) b.setAttribute("aria-pressed", b.dataset.theme === raiz.dataset.theme);
+  const { theme, modo } = raiz.dataset;
+  for (const b of panel.children) {
+    b.dataset.modo = modo;
+    b.setAttribute("aria-pressed", b.dataset.theme === theme);
+  }
+  const texto = modo === "dark" ? "Cambiar a modo claro" : "Cambiar a modo oscuro";
+  $("modo").setAttribute("aria-label", texto);
+  $("modo").title = texto;
   document.querySelector("meta[name=theme-color]").content = getComputedStyle(raiz).getPropertyValue("--sol").trim();
 }
+$("modo").onclick = () => {
+  raiz.dataset.modo = raiz.dataset.modo === "dark" ? "light" : "dark";
+  try { localStorage.setItem("modo", raiz.dataset.modo); } catch {}
+  marcarTema();
+};
 $("tema").onclick = () => abrirTemas(panel.hidden);
 panel.onclick = (e) => {
   const b = e.target.closest("button");

@@ -1,13 +1,18 @@
-/* Temas. Para agregar uno: una línea aquí y su botón en index.html. */
-:root,[data-theme=sol]{color-scheme:light;--bg:#ffffff;--ink:#1c1a17;--suave:#65605a;--linea:#e2ded7;--campo:#f5f2ec;--sol:#ffc22e;--sobre:#1c1a17;--sombra:#c98a00}
-[data-theme=noche]{color-scheme:dark;--bg:#1a1815;--ink:#f6f2ea;--suave:#b5aea3;--linea:#3a362f;--campo:#28251f;--sol:#ffc22e;--sobre:#1c1a17;--sombra:#c98a00}
-[data-theme=oceano]{color-scheme:light;--bg:#f2f9fd;--ink:#0d2a3d;--suave:#4a6577;--linea:#c9dfeb;--campo:#e1f0f8;--sol:#0b6fa8;--sobre:#ffffff;--sombra:#074a72}
-[data-theme=abismo]{color-scheme:dark;--bg:#0a1c2b;--ink:#e8f4fb;--suave:#9dbacb;--linea:#1f3b50;--campo:#122a3d;--sol:#4fc3f0;--sobre:#06202f;--sombra:#1f86b0}
-[data-theme=bosque]{color-scheme:dark;--bg:#12231b;--ink:#eef6ee;--suave:#a5bfae;--linea:#294235;--campo:#1b3126;--sol:#8ad17a;--sobre:#10230f;--sombra:#4f9440}
-[data-theme=chicle]{color-scheme:light;--bg:#fff5f9;--ink:#3c1026;--suave:#7d4a61;--linea:#f3cfde;--campo:#fde6ef;--sol:#f2689a;--sobre:#2c0a1a;--sombra:#b93a69}
-[data-theme=uva]{color-scheme:dark;--bg:#1e1530;--ink:#f4effc;--suave:#b9abd3;--linea:#3b2d58;--campo:#2b2042;--sol:#b794ff;--sobre:#1d1035;--sombra:#7a55c9}
-[data-theme=coral]{color-scheme:light;--bg:#fffaf7;--ink:#33150d;--suave:#76534a;--linea:#f0d8ce;--campo:#fbebe4;--sol:#ff7a59;--sobre:#2e0f06;--sombra:#c24a2b}
-[data-theme=navidad]{color-scheme:dark;--bg:#3a0d14;--ink:#fff3ec;--suave:#e0b3ae;--linea:#64242d;--campo:#4e161f;--sol:#2f9e5b;--sobre:#04150b;--sombra:#17673a}
+/* Temas, cada uno en claro y oscuro. Para agregar uno: dos líneas aquí, su botón y su id en index.html. */
+:root,[data-theme=sol][data-modo=light]{color-scheme:light;--bg:#ffffff;--ink:#1c1a17;--suave:#65605a;--linea:#e2ded7;--campo:#f5f2ec;--sol:#ffc22e;--sobre:#1c1a17;--sombra:#c98a00}
+[data-theme=sol][data-modo=dark]{color-scheme:dark;--bg:#1a1815;--ink:#f6f2ea;--suave:#b5aea3;--linea:#3a362f;--campo:#28251f;--sol:#ffc22e;--sobre:#1c1a17;--sombra:#c98a00}
+[data-theme=oceano][data-modo=light]{color-scheme:light;--bg:#f2f9fd;--ink:#0d2a3d;--suave:#4a6577;--linea:#c9dfeb;--campo:#e1f0f8;--sol:#0b6fa8;--sobre:#ffffff;--sombra:#074a72}
+[data-theme=oceano][data-modo=dark]{color-scheme:dark;--bg:#0a1c2b;--ink:#e8f4fb;--suave:#9dbacb;--linea:#1f3b50;--campo:#122a3d;--sol:#4fc3f0;--sobre:#06202f;--sombra:#1f86b0}
+[data-theme=bosque][data-modo=light]{color-scheme:light;--bg:#f5fbf3;--ink:#14291a;--suave:#4d6653;--linea:#d0e3cd;--campo:#e5f2e2;--sol:#8ad17a;--sobre:#10230f;--sombra:#4f9440}
+[data-theme=bosque][data-modo=dark]{color-scheme:dark;--bg:#12231b;--ink:#eef6ee;--suave:#a5bfae;--linea:#294235;--campo:#1b3126;--sol:#8ad17a;--sobre:#10230f;--sombra:#4f9440}
+[data-theme=chicle][data-modo=light]{color-scheme:light;--bg:#fff5f9;--ink:#3c1026;--suave:#7d4a61;--linea:#f3cfde;--campo:#fde6ef;--sol:#f2689a;--sobre:#2c0a1a;--sombra:#b93a69}
+[data-theme=chicle][data-modo=dark]{color-scheme:dark;--bg:#2a0f1c;--ink:#fdeef4;--suave:#d6aabd;--linea:#4d2437;--campo:#3a1828;--sol:#f2689a;--sobre:#2c0a1a;--sombra:#b93a69}
+[data-theme=uva][data-modo=light]{color-scheme:light;--bg:#f9f6ff;--ink:#24143f;--suave:#62527d;--linea:#ddd1f2;--campo:#eee7fb;--sol:#b794ff;--sobre:#1d1035;--sombra:#7a55c9}
+[data-theme=uva][data-modo=dark]{color-scheme:dark;--bg:#1e1530;--ink:#f4effc;--suave:#b9abd3;--linea:#3b2d58;--campo:#2b2042;--sol:#b794ff;--sobre:#1d1035;--sombra:#7a55c9}
+[data-theme=coral][data-modo=light]{color-scheme:light;--bg:#fffaf7;--ink:#33150d;--suave:#76534a;--linea:#f0d8ce;--campo:#fbebe4;--sol:#ff7a59;--sobre:#2e0f06;--sombra:#c24a2b}
+[data-theme=coral][data-modo=dark]{color-scheme:dark;--bg:#29140e;--ink:#fdf0ea;--suave:#d6b0a3;--linea:#4d2b21;--campo:#391e16;--sol:#ff7a59;--sobre:#2e0f06;--sombra:#c24a2b}
+[data-theme=navidad][data-modo=light]{color-scheme:light;--bg:#fff8f4;--ink:#4a0f18;--suave:#7f4b4c;--linea:#f0d3cd;--campo:#fbe7e1;--sol:#2f9e5b;--sobre:#04150b;--sombra:#17673a}
+[data-theme=navidad][data-modo=dark]{color-scheme:dark;--bg:#3a0d14;--ink:#fff3ec;--suave:#e0b3ae;--linea:#64242d;--campo:#4e161f;--sol:#2f9e5b;--sobre:#04150b;--sombra:#17673a}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Rethink Sans",system-ui,sans-serif}
@@ -25,9 +30,10 @@ input{flex:1 1 240px;min-height:46px;padding:0 16px;font:inherit;color:inherit;b
 .filtros{display:flex;flex-wrap:wrap;gap:8px}
 button,.boton{font:inherit;font-weight:600;min-height:46px;padding:0 16px;border-radius:12px;border:1px solid var(--linea);background:none;color:inherit;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
 button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-#tema{width:46px;padding:0;flex:none}
-#tema svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.temas{position:relative;flex:none}
+#modo,#tema{width:46px;padding:0;flex:none}
+#modo svg,#tema svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.temas{position:relative;flex:none;display:flex}
+#modo{border-radius:12px 0 0 12px}#tema{border-radius:0 12px 12px 0;border-left:0}#tema[aria-expanded=true] svg{transform:rotate(180deg)}
 #panel{position:absolute;z-index:2;right:0;top:54px;width:min(300px,calc(100vw - 32px));padding:10px;display:grid;grid-template-columns:1fr 1fr;gap:6px;background:var(--bg);border:1px solid var(--linea);border-radius:16px;box-shadow:0 12px 32px #0004}
 #panel button{justify-content:flex-start;gap:10px;padding:0 10px;background:var(--bg);color:var(--ink);border-color:var(--linea)}
 #panel button::before{content:"";width:20px;height:20px;border-radius:50%;background:var(--sol);flex:none}
