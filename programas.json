@@ -20,6 +20,15 @@
   {"id":"ramita","nombre":"Ramita","tipos":["web"],"descripcion":"Árboles que guardan mensajes hasta una fecha. Se entra con Google.","web":"https://ramita.web.app/"},
   {"id":"pdfterm","nombre":"pdfterm","tipos":["pc"],"descripcion":"Lee libros en PDF desde la terminal, sin visor gráfico.","repo":"JansenDev/pdfterm","comando":"curl -fsSL https://raw.githubusercontent.com/JansenDev/pdfterm/main/install.sh | bash","sistema":"Linux","pagina":"https://github.com/JansenDev/pdfterm"},
   {
+    "id": "tomo",
+    "nombre": "Tomo",
+    "tipos": ["android"],
+    "descripcion": "Lee tus cómics y mangas en CBZ, ZIP o EPUB, y agrega webcómics con plugins.",
+    "repo": "JansenDev/tomo-plugins",
+    "archivo": "Tomo.apk",
+    "pagina": "https://jansendev.github.io/tomo-plugins/"
+  },
+  {
     "id": "tomo-plugins",
     "nombre": "Taller de plugins",
     "tipos": ["web"],
