@@ -14,6 +14,15 @@
     "archivos": { "Android": "Pegatodo.apk", "Mac": "Pegatodo-Mac.dmg", "Windows": "Pegatodo-Windows.exe" },
     "pagina": "https://jansendev.github.io/pegatodo-web/"
   },
+  {
+    "id": "unimando",
+    "nombre": "Unimando",
+    "tipos": ["android", "escritorio"],
+    "descripcion": "Un solo ratón y teclado para tu Mac, tu Windows y tu Android, cifrado.",
+    "repo": "JansenDev/unimando-web",
+    "archivos": { "Android": "Unimando.apk", "Mac": "Unimando-Mac.dmg", "Windows": "Unimando-Windows.exe" },
+    "pagina": "https://jansendev.github.io/unimando-web/"
+  },
   {"id":"sorteos","nombre":"Sorteos","tipos":["android","web"],"descripcion":"Ruleta, dados, moneda, tómbola, equipos y retos, con azar justo.","repo":"JansenDev/sorteos","archivo":"Sorteos.apk","web":"https://jansendev.github.io/sorteos/"},
   {"id":"navidad","nombre":"Tarjeta de Navidad","tipos":["web"],"descripcion":"Crea una tarjeta con nieve, villancicos y tu mensaje, y envía el enlace.","web":"https://jansendev.github.io/navidad/crear.html"},
   {"id":"lyric","nombre":"Lyric","tipos":["web","pc"],"descripcion":"Dedica una canción con su letra sincronizada, o sigue la letra en tu consola.","web":"https://jansendev.github.io/lyric/crear.html","comando":"curl -fsSL https://raw.githubusercontent.com/JansenDev/lyric/main/install.sh | sh","sistema":"Linux, macOS y WSL","pagina":"https://github.com/JansenDev/lyric"},
