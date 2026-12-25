@@ -41,7 +41,7 @@ function tarjeta(p) {
     if (a) acciones.append(el("a", { className: "boton", href: a.browser_download_url, textContent: sistema, ariaLabel: `Descargar ${p.nombre} para ${sistema}`, title: tamano(a.size) }));
   }
   if (p.web) acciones.append(el("a", { className: archivo ? "boton segundo" : "boton", href: p.web, textContent: "Abrir web" }));
-  if (p.pagina) acciones.append(el("a", { className: "boton segundo", href: p.pagina, textContent: "Ver más" }));
+  if (p.pagina) acciones.append(el("a", { className: "boton segundo", href: p.pagina, textContent: p.paginaTexto ?? "Ver más" }));
   if (p.enlace) acciones.append(el("button", { type: "button", textContent: "QR", ariaLabel: `Código QR de ${p.nombre}`, onclick: () => {
     $("qr-titulo").textContent = p.nombre;
     $("qr-imagen").src = `qr/${p.id}.svg`;

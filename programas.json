@@ -26,13 +26,15 @@
     "descripcion": "Lee tus cómics y mangas en CBZ, ZIP o EPUB, y agrega webcómics con plugins.",
     "repo": "JansenDev/tomo-plugins",
     "archivo": "Tomo.apk",
-    "pagina": "https://jansendev.github.io/tomo-plugins/"
+    "pagina": "https://jansendev.github.io/tomo-plugins/tomo.html"
   },
   {
     "id": "tomo-plugins",
-    "nombre": "Taller de plugins",
+    "nombre": "Taller de plugins para Tomo",
     "tipos": ["web"],
-    "descripcion": "Arma plugins de lectura señalando los elementos de una web, con vista previa.",
-    "web": "https://jansendev.github.io/tomo-plugins/"
+    "descripcion": "Crea plugins para la app Tomo señalando los elementos de una web, con vista previa.",
+    "web": "https://jansendev.github.io/tomo-plugins/",
+    "pagina": "https://jansendev.github.io/tomo-plugins/tomo.html",
+    "paginaTexto": "Ver Tomo"
   }
 ]
