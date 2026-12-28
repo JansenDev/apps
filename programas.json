@@ -15,6 +15,15 @@
     "pagina": "https://jansendev.github.io/pegatodo-web/"
   },
   {
+    "id": "tranqui",
+    "nombre": "Tranqui",
+    "tipos": ["android"],
+    "descripcion": "Bloquea anuncios y rastreadores en tus apps, sin root.",
+    "repo": "JansenDev/tranqui-web",
+    "archivo": "Tranqui.apk",
+    "pagina": "https://jansendev.github.io/tranqui-web/"
+  },
+  {
     "id": "unimando",
     "nombre": "Unimando",
     "tipos": ["android", "escritorio"],
