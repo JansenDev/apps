@@ -24,6 +24,15 @@
     "pagina": "https://jansendev.github.io/tranqui-web/"
   },
   {
+    "id": "descarte",
+    "nombre": "Descarte",
+    "tipos": ["android"],
+    "descripcion": "Limpia tus fotos, videos y archivos deslizando, como en una app de citas.",
+    "repo": "JansenDev/descarte-web",
+    "archivo": "Descarte.apk",
+    "pagina": "https://jansendev.github.io/descarte-web/"
+  },
+  {
     "id": "unimando",
     "nombre": "Unimando",
     "tipos": ["android", "escritorio"],
