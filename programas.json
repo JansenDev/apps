@@ -24,6 +24,15 @@
     "pagina": "https://jansendev.github.io/tranqui-web/"
   },
   {
+    "id": "borde-rgb",
+    "nombre": "Borde RGB",
+    "tipos": ["android"],
+    "descripcion": "Luces de colores en los bordes de tu pantalla, sobre tu propio fondo.",
+    "repo": "JansenDev/borde-rgb-web",
+    "archivo": "BordeRGB.apk",
+    "pagina": "https://jansendev.github.io/borde-rgb-web/"
+  },
+  {
     "id": "descarte",
     "nombre": "Descarte",
     "tipos": ["android"],
