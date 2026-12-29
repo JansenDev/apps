@@ -24,6 +24,17 @@
     "pagina": "https://jansendev.github.io/tranqui-web/"
   },
   {
+    "id": "creador-temas",
+    "nombre": "Creador de Temas",
+    "tipos": [
+      "android"
+    ],
+    "descripcion": "Crea temas animados con tu foto, luces, efectos y texto.",
+    "repo": "JansenDev/creador-temas-web",
+    "archivo": "CreadorDeTemas.apk",
+    "pagina": "https://jansendev.github.io/creador-temas-web/"
+  },
+  {
     "id": "borde-rgb",
     "nombre": "Borde RGB",
     "tipos": ["android"],
