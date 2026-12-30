@@ -84,5 +84,14 @@
     "web": "https://jansendev.github.io/tomo-plugins/",
     "pagina": "https://jansendev.github.io/tomo-plugins/tomo.html",
     "paginaTexto": "Ver Tomo"
+  },
+  {
+    "id": "barra-libre",
+    "nombre": "Barra Libre",
+    "tipos": ["android"],
+    "descripcion": "Entrena calistenia desde tu nivel: qué hacer hoy, figuras animadas y tabata.",
+    "repo": "JansenDev/barra-libre-web",
+    "archivo": "BarraLibre.apk",
+    "pagina": "https://jansendev.github.io/barra-libre-web/"
   }
 ]
