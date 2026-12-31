@@ -120,16 +120,5 @@
     "repo": "JansenDev/retrato-web",
     "archivo": "Retrato.apk",
     "pagina": "https://jansendev.github.io/retrato-web/"
-  },
-  {
-    "id": "me-queda",
-    "nombre": "Me Queda",
-    "tipos": [
-      "android"
-    ],
-    "descripcion": "Tu talla en cada marca según tus medidas, y la ropa puesta sobre tu foto.",
-    "repo": "JansenDev/me-queda-web",
-    "archivo": "MeQueda.apk",
-    "pagina": "https://jansendev.github.io/me-queda-web/"
   }
 ]
