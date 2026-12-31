@@ -131,5 +131,14 @@
     "repo": "JansenDev/me-queda-web",
     "archivo": "MeQueda.apk",
     "pagina": "https://jansendev.github.io/me-queda-web/"
+  },
+  {
+    "id": "bajatodo",
+    "nombre": "Bajatodo",
+    "tipos": ["android"],
+    "descripcion": "Guarda en tu galería videos de tus redes, o solo su audio.",
+    "repo": "JansenDev/bajatodo-web",
+    "archivo": "Bajatodo.apk",
+    "pagina": "https://jansendev.github.io/bajatodo-web/"
   }
 ]
