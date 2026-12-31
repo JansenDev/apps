@@ -93,5 +93,32 @@
     "repo": "JansenDev/barra-libre-web",
     "archivo": "BarraLibre.apk",
     "pagina": "https://jansendev.github.io/barra-libre-web/"
+  },
+  {
+    "id": "cuaderno",
+    "nombre": "Cuaderno",
+    "tipos": ["android"],
+    "descripcion": "Guarda piropos, frases y respuestas, escritos, con voz o desde un video.",
+    "repo": "JansenDev/cuaderno-web",
+    "archivo": "Cuaderno.apk",
+    "pagina": "https://jansendev.github.io/cuaderno-web/"
+  },
+  {
+    "id": "mi-semana",
+    "nombre": "Mi Semana",
+    "tipos": ["android"],
+    "descripcion": "Tus comidas y tus ejercicios de cada día en un solo calendario.",
+    "repo": "JansenDev/mi-semana-web",
+    "archivo": "MiSemana.apk",
+    "pagina": "https://jansendev.github.io/mi-semana-web/"
+  },
+  {
+    "id": "retrato",
+    "nombre": "Retrato",
+    "tipos": ["android"],
+    "descripcion": "Guarda en tu galería la foto de perfil que tengas abierta en WhatsApp Web.",
+    "repo": "JansenDev/retrato-web",
+    "archivo": "Retrato.apk",
+    "pagina": "https://jansendev.github.io/retrato-web/"
   }
 ]
